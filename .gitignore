@@ -1,0 +1,41 @@
+# Ambiente Virtual
+venv/
+env/
+ENV/
+.venv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Dados
+data/notes.json
+data/*.json
+
+# Logs
+*.log
+logs/
+
+# Temporários
+.tmp/
+temp/
+*.tmp
+
+# Sistema Operacional
+.DS_Store
+Thumbs.db
+desktop.ini
